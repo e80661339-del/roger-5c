@@ -1,38 +1,60 @@
-/* Estilos base y tipografía */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-/* Animación de entrada para el modal */
-@keyframes modalFadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.96) translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
+main {
+  text-align: center;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  width: 90%;
 }
 
-.modal-animate {
-  animation: modalFadeIn 0.2s ease-out forwards;
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
 }
 
-/* Personalización sutil de la barra de desplazamiento */
-::-webkit-scrollbar {
-  width: 8px;
+p {
+  color: #4a5568;
+  margin-bottom: 1.5rem;
 }
 
-::-webkit-scrollbar-track {
-  background: transparent;
+button {
+  background: #3182ce;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
 }
 
-::-webkit-scrollbar-thumb {
-  background: rgba(100, 116, 139, 0.35);
-  border-radius: 9999px;
+button:hover {
+  background: #2b6cb0;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(100, 116, 139, 0.55);
+button:active {
+  transform: scale(0.97);
+}
+
+#contador {
+  margin-top: 1.2rem;
+  font-weight: 600;
+  color: #2d3748;
 }
